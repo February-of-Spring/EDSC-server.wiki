@@ -1,0 +1,69 @@
+## 카테고리 전체 목록 조회하기
+### GET /categories
+### ResponseBody
+```json
+[
+    {
+        "id": 1,
+        "parent": {
+            "id": 1,
+            "name": "DSC Ewha Activity",
+            "level": 1,
+            "parentCategoryId": 1
+        },
+        "child": [
+            {
+                "id": 4,
+                "name": "공지사항",
+                "level": 2,
+                "parentCategoryId": 1
+            },
+            {
+                "id": 5,
+                "name": "정보공유",
+                "level": 2,
+                "parentCategoryId": 1
+            },
+            {
+                "id": 6,
+                "name": "자유게시판",
+                "level": 2,
+                "parentCategoryId": 1
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "parent": {
+            "id": 2,
+            "name": "개발 파트별 게시판",
+            "level": 1,
+            "parentCategoryId": 2
+        },
+        "child": [
+            {
+                "id": 7,
+                "name": "프론트엔드",
+                "level": 2,
+                "parentCategoryId": 2
+            },
+            {
+                "id": 8,
+                "name": "백엔드",
+                "level": 2,
+                "parentCategoryId": 2
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "parent": {
+            "id": 3,
+            "name": "프로젝트별 게시판",
+            "level": 1,
+            "parentCategoryId": 3
+        },
+        "child": []
+    }
+]
+```
