@@ -1,6 +1,7 @@
 ## 카테고리 전체 목록 조회하기
 ### GET /categories
 ### ResponseBody
+원하시는 데이터 모형이 있으시다면 말씀해주세요 :>
 ```json
 [
     {
