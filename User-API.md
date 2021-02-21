@@ -127,3 +127,64 @@
     ]
 }
 ```
+## 사용자의 좋아요 게시물 가져오기
+### GET /users/:id/likes
+### responseBody
+```json
+{
+    "totalNum": 3,
+    "postList": [
+        {
+            "user": {
+                "email": "hoit1302@ewhain.net",
+                "name": "박주은",
+                "nickname": "hoit1302",
+                "profileImage": "example.png"
+            },
+            "title": "falling",
+            "content": "day6 💛⛄",
+            "likeCount": 1,
+            "viewCount": 3,
+            "createdAt": "2021-02-20T03:31:40.000+00:00",
+            "modifiedAt": "2021-02-20T03:31:40.000+00:00",
+            "category": "SPRING BOOT",
+            "images": null,
+            "files": null
+        },
+        {
+            "user": {
+                "email": "hoit1302@ewhain.net",
+                "name": "박주은",
+                "nickname": "hoit1302",
+                "profileImage": "example.png"
+            },
+            "title": "카테고리 REACT post test",
+            "content": "day6 💛⛄",
+            "likeCount": 2,
+            "viewCount": 0,
+            "createdAt": "2021-02-20T03:38:06.000+00:00",
+            "modifiedAt": "2021-02-20T03:38:06.000+00:00",
+            "category": "REACT",
+            "images": null,
+            "files": null
+        },
+        {
+            "user": {
+                "email": "hoit1302@ewhain.net",
+                "name": "박주은",
+                "nickname": "hoit1302",
+                "profileImage": "example.png"
+            },
+            "title": "카테고리 SWIFT post test",
+            "content": "day6 💛⛄",
+            "likeCount": 1,
+            "viewCount": 0,
+            "createdAt": "2021-02-20T03:41:31.000+00:00",
+            "modifiedAt": "2021-02-20T03:41:31.000+00:00",
+            "category": "SWIFT",
+            "images": null,
+            "files": null
+        }
+    ]
+}
+```
