@@ -33,8 +33,8 @@
 ```
 ## 수정
 ### PUT /posts/:id
-**requestbody**
-email은 수정되지 않습니다.
+**requestbody**<br>
+email은 유저 확인 용도로, 수정되지 않습니다.
 ```json
 {
     "email": "hoit1302@ewhain.net",
