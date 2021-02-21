@@ -46,7 +46,7 @@ email은 유저 확인 용도로, 수정되지 않습니다.
     "email": "hoit1302@ewhain.net",
     "title": "수정 test",
     "content": "수정되었습니다. 💛⛄🙄",
-    "categoryName": "새로운 카테고리",
+    "categoryName": "백엔드",
     "images": null,
     "files": null
 }
