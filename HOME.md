@@ -12,3 +12,5 @@
 - 유저 목록 조회하기
 - 유저의 게시물 조회하기
 - 유저의 좋아요 게시물 조회하기
+## [Category](https://github.com/dsc-ewha-board/EDSC-server/wiki/Category-API)
+- 카테고리 전체 목록 조회하기
