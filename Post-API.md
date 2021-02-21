@@ -4,9 +4,9 @@
 ```json
 {
     "email": "hoit1302@ewhain.net",
-    "title": "카테고리 MAZZZZY 새로 생성되었는지 post test",
-    "content": "day6 💛⛄",
-    "categoryName" : "MAZZZZY"
+    "title": "react study1",
+    "content": "react study~~~",
+    "categoryName": "프론트엔드"
 }
 ```
 ## 조회
