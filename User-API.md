@@ -11,6 +11,30 @@
 }
 ```
 
+## 유저 목록 가져오기
+### GET /users
+### responseBody
+```json
+{
+    "totalNum": 2,
+    "userList": [
+        {
+            "email": "hoit1302@ewhain.net",
+            "name": "박주은",
+            "nickname": "hoit1302",
+            "phone": "010-11111-1111",
+            "profileImage": "example.png"
+        },
+        {
+            "email": "example@gmail.com",
+            "name": "김구름",
+            "nickname": "구름빵",
+            "phone": "010-1234-5678",
+            "profileImage": "example2.png"
+        }
+    ]
+}
+```
 ## 유저의 게시물 가져오기
 ### GET /users/:id/posts
 ### responseBody
