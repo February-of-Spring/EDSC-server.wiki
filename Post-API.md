@@ -14,19 +14,25 @@
 **requestbody**
 ```json
 {
+    "id": 7,
     "user": {
-        "email": "example@gamil.com",
-        "name": "홍길동",
-        "nickname": "동에번쩍",
+        "email": "hoit1302@ewhain.net",
+        "name": "박주은",
+        "nickname": "hoit1302",
         "profileImage": "example.png"
     },
-    "title": "예시 제목",
-    "content": "예시 내용 💛⛄🙄",
-    "likeCount": 0,
-    "viewCount": 7,
-    "createdAt": "2021-02-20T03:41:58.000+00:00",
-    "modifiedAt": "2021-02-20T10:08:15.000+00:00",
-    "category": "카테고리 이름",
+    "title": "카테고리 SWIFT post test",
+    "content": "day6 💛⛄",
+    "likeCount": 1,
+    "viewCount": 2,
+    "createdAt": "2021-02-20T03:41:31.000+00:00",
+    "modifiedAt": "2021-02-20T03:41:31.000+00:00",
+    "category": {
+        "id": 4,
+        "name": "백엔드",
+        "level": 2,
+        "parentCategoryId": null
+    },
     "images": null,
     "files": null
 }
