@@ -14,24 +14,24 @@
 **requestbody**
 ```json
 {
-    "id": 7,
+    "id": 16,
     "user": {
         "email": "hoit1302@ewhain.net",
         "name": "박주은",
         "nickname": "hoit1302",
         "profileImage": "example.png"
     },
-    "title": "카테고리 SWIFT post test",
-    "content": "day6 💛⛄",
-    "likeCount": 1,
-    "viewCount": 2,
-    "createdAt": "2021-02-20T03:41:31.000+00:00",
-    "modifiedAt": "2021-02-20T03:41:31.000+00:00",
+    "title": "spring boot study1",
+    "content": "spring boot study~~~",
+    "likeCount": 0,
+    "viewCount": 6,
+    "createdAt": "2021-02-21T15:29:38.000+00:00",
+    "modifiedAt": "2021-02-21T15:29:38.000+00:00",
     "category": {
         "id": 4,
         "name": "백엔드",
         "level": 2,
-        "parentCategoryId": null
+        "parentCategoryId": 2
     },
     "images": null,
     "files": null
