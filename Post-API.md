@@ -34,8 +34,10 @@
 ## 수정
 ### PUT /posts/:id
 **requestbody**
+email은 수정되지 않습니다.
 ```json
 {
+    "email": "hoit1302@ewhain.net",
     "title": "수정 test",
     "content": "수정되었습니다. 💛⛄🙄",
     "categoryName": "새로운 카테고리",
