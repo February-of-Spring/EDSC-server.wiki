@@ -1,4 +1,17 @@
-## 사용자의 게시물 가져오기
+## 유저 정보 가져오기
+### GET /users/:id
+### responseBody
+```json
+{
+    "email": "hoit1302@ewhain.net",
+    "name": "박주은",
+    "nickname": "hoit1302",
+    "phone": "010-11111-1111",
+    "profileImage": "example.png"
+}
+```
+
+## 유저의 게시물 가져오기
 ### GET /users/:id/posts
 ### responseBody
 ```json
@@ -127,6 +140,7 @@
     ]
 }
 ```
+
 ## 사용자의 좋아요 게시물 가져오기
 ### GET /users/:id/likes
 ### responseBody
