@@ -87,11 +87,11 @@ level: 1
 ```json
 {
 	"name": "자기소개",
-	"level": 1,
+	"level": 1
 }
 ```
 **하위 카테고리 생성**<br>
-level: 2# 
+level: 2
 ```json
 {
 	"name": "프로젝트팀1",
