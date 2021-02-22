@@ -79,3 +79,23 @@
     }
 ]
 ```
+## 카테고리 생성하기
+### POST /category
+### RequestBody
+**상위 카테고리 생성**<br>
+level: 1
+```json
+{
+	"name": "프로젝트팀1",
+	"level": 1,
+}
+```
+**하위 카테고리 생성**<br>
+level: 2# 
+```json
+{
+	"name": "프로젝트팀1",
+	"level": 2,
+	"parentId": 3
+}
+```
