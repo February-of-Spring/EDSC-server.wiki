@@ -34,3 +34,4 @@ email의 경우, 수정은 불가능하고 사용자의 수정 권한을 확인�
 
 ## 댓글 삭제하기
 ### DELETE /posts/:post_id/comments/:comment_id
+- devicetoken 으로 권한 확인하기
