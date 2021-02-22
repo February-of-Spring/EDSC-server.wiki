@@ -18,6 +18,7 @@
   - 카테고리 생성하기
   - 카테고리 수정하기
   - 카테고리 삭제하기
+- 카테고리 별 게시물 리스트 불러오기
 ## [Comment](https://github.com/dsc-ewha-board/EDSC-server/wiki/Comment-API)
 - 댓글 작성하기
 - 대댓글 작성하기
